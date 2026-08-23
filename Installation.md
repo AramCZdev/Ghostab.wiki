@@ -26,6 +26,11 @@ flatpak install (path to your file)
 ```
 3. Run `flatpak run io.github.aramcz.ghostab` and Ghostab will open
 
+
+## Android
+
+- Support for Ghostab will one day be released (No promises)
+
 ## MacOS
 
 - Support for Ghostab is not planned
