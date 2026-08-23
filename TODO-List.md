@@ -21,3 +21,4 @@
 - [ ] Bookmarks
 - [ ] Anti-fingerprint protection
 - [ ] Integrated Ad Blocker
+- [ ] Chrome Mask (makes sites think you're on Chrome)
