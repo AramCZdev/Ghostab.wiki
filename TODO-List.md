@@ -1,16 +1,22 @@
-## TODO
+# TODO
 
+## Alpha
+
+- [ ] Complete HTML support
 - [ ] Better search engine
-- [ ] Bookmarks
 - [ ] Downloads
 - [ ] Private (incognito) mode
+- [X] Keyboard shortcuts (Ctrl+T, Ctrl+W, Ctrl+L, ...)
+- [ ] Update checker
+
+## Beta
+
+- [ ] Debian Repositories
 - [ ] Find in page (Ctrl+F)
 - [ ] Zoom controls (Ctrl + / Ctrl -)
 - [ ] JavaScript support
 - [ ] CSS Support
-- [ ] JS Support
 - [ ] HTML5 input elements (forms, buttons)
 - [ ] DevTools
-- [X] Keyboard shortcuts (Ctrl+T, Ctrl+W, Ctrl+L, ...)
-- [ ] Update checker
-- [ ] Debian Repositories
+- [ ] Bookmarks
+- [ ] Anti-fingerprint protection
