@@ -1,6 +1,4 @@
-# TODO
-
-## Alpha
+# Alpha
 
 - [ ] Complete HTML support
 - [ ] Better search engine
@@ -9,7 +7,7 @@
 - [X] Keyboard shortcuts (Ctrl+T, Ctrl+W, Ctrl+L, ...)
 - [ ] Update checker
 
-## Beta
+# Beta
 
 - [ ] Debian Repositories
 - [ ] Find in page (Ctrl+F)
