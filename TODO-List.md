@@ -20,3 +20,4 @@
 - [ ] DevTools
 - [ ] Bookmarks
 - [ ] Anti-fingerprint protection
+- [ ] Integrated Ad Blocker
