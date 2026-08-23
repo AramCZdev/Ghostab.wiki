@@ -1,0 +1,1 @@
+© 2026 AramCZ. Licensed under the GNU General Public License v3.0.
