@@ -1,5 +1,3 @@
-# Installation
-
 ## Windows
 
 1. Download the .exe file
