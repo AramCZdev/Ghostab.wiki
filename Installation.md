@@ -8,7 +8,7 @@
 
 ## Linux
 
-### Debian (recommended)
+### Debian
 
 1. Downlod the `.deb` package from releases or from [the official site](https://aramczdev.github.io/ghostab)
 2. Open your terminal and write
