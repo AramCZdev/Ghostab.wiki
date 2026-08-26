@@ -6,6 +6,7 @@
 - [ ] Private (incognito) mode
 - [X] Keyboard shortcuts (Ctrl+T, Ctrl+W, Ctrl+L, ...)
 - [ ] Update checker
+- [ ] Emoji integration
 
 # Beta
 
