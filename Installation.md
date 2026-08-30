@@ -39,6 +39,11 @@ flatpak install (path to your file)
 4. In the `bin` folder, you will find `curl.exe`, `libcurl-x64.dll`, and `curl-ca-bundle.crt`. **Copy all three files.**
 5. Create a new folder somewhere on your Mac and name it whatever you want.
 6. Paste `curl.exe`, `libcurl-x64.dll`, and `curl-ca-bundle.crt` into the folder.
+7. Run
+```bash
+mkdir -p ~/.wine/drive_c/windows/Fonts
+cp ~/Library/Fonts/NotoSans-Regular.ttf ~/.wine/drive_c/windows/Fonts/
+```
 7. Download the latest version of Ghostab.
 8. Copy `ghostab_X.X.X-x_windows_amd64.exe` into the same folder as `curl.exe`, `libcurl-x64.dll`, and `curl-ca-bundle.crt`.
 9. Run `ghostab_X.X.X-x_windows_amd64.exe` using Wine. Ghostab should now start.
