@@ -20,4 +20,9 @@
 - [ ] Bookmarks
 - [ ] Anti-fingerprint protection
 - [ ] Integrated Ad Blocker
+
+# Post-Launch
+
 - [ ] Chrome Mask (makes sites think you're on Chrome)
+- [ ] WebHID support
+- [ ] WebUSB support
