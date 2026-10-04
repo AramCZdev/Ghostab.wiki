@@ -4,7 +4,7 @@
 - [ ] Better search engine
 - [ ] Downloads
 - [ ] Private (incognito) mode
-- [X] Keyboard shortcuts (Ctrl+T, Ctrl+W, Ctrl+L, ...)
+- [ ] Keyboard shortcuts (Ctrl+T, Ctrl+W, Ctrl+L, ...)
 - [ ] Update checker
 - [ ] Emoji integration
 
