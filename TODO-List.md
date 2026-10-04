@@ -10,7 +10,7 @@
 
 # Beta
 
-- [ ] Debian Repositories
+- [ ] Ubuntu PPA
 - [ ] Find in page (Ctrl+F)
 - [ ] Zoom controls (Ctrl + / Ctrl -)
 - [ ] JavaScript support
