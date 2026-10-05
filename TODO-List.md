@@ -10,7 +10,6 @@
 
 # Beta
 
-- [ ] Ubuntu PPA
 - [ ] Find in page (Ctrl+F)
 - [ ] Zoom controls (Ctrl + / Ctrl -)
 - [ ] JavaScript support
@@ -26,3 +25,4 @@
 - [ ] Chrome Mask (makes sites think you're on Chrome)
 - [ ] WebHID support
 - [ ] WebUSB support
+- [ ] Ubuntu PPA
