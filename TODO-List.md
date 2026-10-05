@@ -1,6 +1,6 @@
 # Alpha
 
-- [X] Complete HTML support
+- [ ] Complete HTML support
 - [ ] Better search engine
 - [ ] Downloads
 - [ ] Private (incognito) mode
