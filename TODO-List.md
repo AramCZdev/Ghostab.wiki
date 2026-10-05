@@ -1,10 +1,10 @@
 # Alpha
 
-- [ ] Complete HTML support
+- [X] Complete HTML support
 - [ ] Better search engine
 - [ ] Downloads
 - [ ] Private (incognito) mode
-- [ ] Keyboard shortcuts (Ctrl+T, Ctrl+W, Ctrl+L, ...)
+- [X] Keyboard shortcuts (Ctrl+T, Ctrl+W, Ctrl+L, ...)
 - [ ] Update checker
 - [ ] Emoji integration
 
