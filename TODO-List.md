@@ -1,7 +1,7 @@
 # Alpha
 
 - [ ] Complete HTML support
-- [ ] Better search engine
+- [X] Better search engine
 - [ ] Downloads
 - [ ] Private (incognito) mode
 - [X] Keyboard shortcuts (Ctrl+T, Ctrl+W, Ctrl+L, ...)
