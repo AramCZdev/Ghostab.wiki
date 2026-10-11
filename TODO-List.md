@@ -5,7 +5,7 @@
 - [ ] Downloads
 - [ ] Private (incognito) mode
 - [X] Keyboard shortcuts (Ctrl+T, Ctrl+W, Ctrl+L, ...)
-- [ ] Update checker
+- [X] Update checker
 - [ ] Emoji integration
 
 # Beta
