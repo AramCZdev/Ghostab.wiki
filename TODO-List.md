@@ -3,6 +3,7 @@
 - [X] HTML support
 - [X] Better search engine
 - [ ] Private (incognito) mode
+- [ ] Downloads
 - [X] Keyboard shortcuts (Ctrl+T, Ctrl+W, Ctrl+L, ...)
 - [X] Update checker
 - [ ] Emoji integration
@@ -18,7 +19,6 @@
 - [ ] Bookmarks
 - [ ] Anti-fingerprint protection
 - [ ] Integrated Ad Blocker
-- [ ] Downloads
 
 # Post-Launch
 
